@@ -1,1 +1,1 @@
-# Drippchik
+![alt text](assets/menu.png)
